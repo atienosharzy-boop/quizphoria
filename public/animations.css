@@ -1,0 +1,28 @@
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(.4);opacity:0}70%{transform:scale(1.15)}100%{transform:scale(1);opacity:1}}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.tiles span{animation:floaty 4s ease-in-out infinite}
+.tiles span:nth-child(2){animation-delay:-.7s}
+.tiles span:nth-child(3){animation-delay:-1.4s}
+.tiles span:nth-child(4){animation-delay:-2.1s}
+.tiles span:nth-child(5){animation-delay:-2.8s}
+.tiles span:nth-child(6){animation-delay:-3.5s}
+.hero .kick,.hero h1,.hero p,.hero .btn{animation:fadeUp .7s ease both}
+.hero h1{animation-delay:.1s}
+.hero p{animation-delay:.2s}
+.hero .btn{animation-delay:.3s}
+.page.on .card,.page.on .step,.page.on .sub{animation:fadeUp .6s ease both}
+.page.on .card:nth-child(2),.page.on .step:nth-child(2),.page.on .sub:nth-child(2){animation-delay:.1s}
+.page.on .card:nth-child(3),.page.on .step:nth-child(3),.page.on .sub:nth-child(3){animation-delay:.2s}
+.page.on .card:nth-child(4),.page.on .step:nth-child(4),.page.on .sub:nth-child(4){animation-delay:.3s}
+.card,.sub,.grade,.btn{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 12px 26px #15305f22}
+.sub:hover{animation:floaty 2.5s ease-in-out infinite}
+.grade:hover{transform:scale(1.07)}
+.btn.g:hover{animation:pulse 1s ease-in-out infinite}
+.logo i{animation:pulse 3s ease-in-out infinite}
+#end .stars{animation:pop .6s ease both}
+.bad{animation:shake .4s ease}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
